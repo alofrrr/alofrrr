@@ -7,9 +7,7 @@
 <h3 align="center">🌸 um pouquinho sobre mim</h3>
 
 <p align="center">
-  eu transformo ideias em telas - de preferência bonitas, leves e fáceis de usar.<br />
-  formada em ciência da computação e pós-graduanda em arquitetura e desenvolvimento de sistemas.<br />
-  de belo horizonte, movida a café e a detalhes bem feitinhos.
+  desenvolvedora front-end, formada em ciência da computação.
 </p>
 
 <br />

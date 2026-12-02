@@ -64,7 +64,7 @@
 
     <g class="in3">
       <text class="t" x="450" y="196" text-anchor="middle" font-size="21" font-weight="500" fill="#a61e4d">desenvolvedora front-end<tspan class="cursor" font-weight="700" fill="#e64980"> _</tspan></text>
-      <text class="t" x="450" y="230" text-anchor="middle" font-size="15" fill="#c2255c" opacity=".85">ciência da computação  ·  belo horizonte  ·  café</text>
+      <text class="t" x="450" y="230" text-anchor="middle" font-size="15" fill="#c2255c" opacity=".85">ciência da computação  ·  belo horizonte</text>
     </g>
 
     <g transform="translate(450 254)"><use href="#heart" class="beat" fill="#e64980"/></g>
