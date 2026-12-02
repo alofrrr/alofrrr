@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" width="900" height="120" role="img" aria-label="obrigada pela visita">
+  <defs>
+    <linearGradient id="w" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffd0e4"/>
+      <stop offset="1" stop-color="#ff9ec7"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="900" height="120" rx="28"/></clipPath>
+    <path id="heart" d="M0,7 C-14,-4 -6,-13 0,-5 C6,-13 14,-4 0,7Z"/>
+  </defs>
+  <style>
+    .t { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .w1 { animation: mv 9s ease-in-out infinite alternate; }
+    .w2 { animation: mv 13s ease-in-out infinite alternate-reverse; }
+    .beat { animation: beat 1.6s ease-in-out infinite; }
+    @keyframes mv { from { transform: translateX(0) } to { transform: translateX(-180px) } }
+    @keyframes beat { 0%,100% { transform: scale(1) } 30% { transform: scale(1.25) } 50% { transform: scale(1) } }
+  </style>
+  <g clip-path="url(#c)">
+    <rect width="900" height="120" fill="#fff0f6"/>
+    <path class="w2" fill="#ffb3d1" opacity=".55" d="M0,62 C90,30 180,94 270,62 C360,30 450,94 540,62 C630,30 720,94 810,62 C900,30 990,94 1080,62 L1080,120 L0,120Z"/>
+    <path class="w1" fill="url(#w)" d="M0,78 C90,50 180,106 270,78 C360,50 450,106 540,78 C630,50 720,106 810,78 C900,50 990,106 1080,78 L1080,120 L0,120Z"/>
+    <text class="t" x="438" y="40" text-anchor="middle" font-size="18" font-weight="600" fill="#c2255c">obrigada pela visita</text>
+    <g transform="translate(540 35)"><use href="#heart" class="beat" fill="#e64980"/></g>
+  </g>
+</svg>
