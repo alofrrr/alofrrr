@@ -3,8 +3,8 @@
 
 ###
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=pt-br&hide_border=false&username=alofrrr" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?locale=pt-br&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&username=alofrrr" height="150" alt="languages graph"  />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alofrrr&theme=dracula" height="150" alt="stats graph"  />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=alofrrr&theme=dracula" height="150" alt="languages graph"  />
 </div>
 
 ###
@@ -23,7 +23,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="46" width="65" alt="github logo"  />
 </div>
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=21r2m7lynhuym3ccifqdwl5wi&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&bar_color=53b14f&bar_color_cover=true)](https://spotify-github-profile.kittinanx.com/api/view?uid=21r2m7lynhuym3ccifqdwl5wi&redirect=true)
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=644ofweifmh2qo1k1p9c17re5&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&bar_color=53b14f&bar_color_cover=true)](https://spotify-github-profile.kittinanx.com/api/view?uid=644ofweifmh2qo1k1p9c17re5&redirect=true)
 <img src="https://i.pinimg.com/originals/89/c2/e5/89c2e58a1b6c95a20c29b7fad3787034.jpg" height="150" width="170" alt="picapau bebendo cafezinho"  />
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=21r2m7lynhuym3ccifqdwl5wi&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&bar_color=53b14f&bar_color_cover=true)](https://spotify-github-profile.kittinanx.com/api/view?uid=21r2m7lynhuym3ccifqdwl5wi&redirect=true)
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=644ofweifmh2qo1k1p9c17re5&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&bar_color=53b14f&bar_color_cover=true)](https://spotify-github-profile.kittinanx.com/api/view?uid=644ofweifmh2qo1k1p9c17re5&redirect=true)
 
